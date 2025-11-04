@@ -27,6 +27,6 @@ var f8 = versenyzok
     .GroupBy(v => v.Kategoria)
     .OrderBy(g => g.Key)
     .ToDictionary(g => g.Key, g => g.Count());
-Console.WriteLine("8f.: férfi versenyzők kategóriánként:");
+Console.WriteLine("8f.: férfi versenyzők száma kategóriánként:");
 foreach (var kvp in f8) Console.WriteLine($"\t{kvp.Key,-4} - {kvp.Value,3} fő");
 
